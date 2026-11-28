@@ -6,10 +6,9 @@
 
 ### Student Details
 
-- Name: YOUR NAME
-- Roll Number: YOUR ROLL NUMBER
-- Branch: YOUR BRANCH
-- Section: YOUR SECTION
+- Name: Divyanjali
+- Roll Number: N26V01A0228
+- Section: 3
 
 ## Problem Statement
 
